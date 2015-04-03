@@ -1,0 +1,11 @@
+##_OutVoice_—Product Description##
+
+A simple-to-use iPhone app for the on-the-go consultant/freelancer to produce and send invoices to clients.
+
+##Core Functionality##
+
+1. Setup/Customization. Create XML-based client database. Store user's personal/company logo.
+2. Lookup client for invoice creation.
+3. Create Invoice as PDF.
+4. Send invoice to client and user's email.
+
