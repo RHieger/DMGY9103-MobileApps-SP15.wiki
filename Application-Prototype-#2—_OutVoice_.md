@@ -1,4 +1,4 @@
-______##_OutVoice_—Product Description##
+##_OutVoice_—Product Description##
 
 A simple-to-use iPhone app for the on-the-go consultant/freelancer to produce and send invoices to clients.
 
