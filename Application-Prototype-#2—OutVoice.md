@@ -9,3 +9,11 @@ A simple-to-use iPhone app for the on-the-go consultant/freelancer to produce an
 3. Create Invoice as PDF.
 4. Send invoice to client and user's email.
 
+##Minimum Screen Views to Satisfy Functionality##
+
+* Client Search View (Main Screen)
+* Create Invoice View
+* Preview/Send Invoice View
+* Setup View
+
+Clickable POP Prototype for OutVoice
