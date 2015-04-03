@@ -16,4 +16,4 @@ A simple-to-use iPhone app for the on-the-go consultant/freelancer to produce an
 * Preview/Send Invoice View
 * Setup View
 
-Clickable POP Prototype for OutVoice
+Clickable POP Prototype for _**OutVoice**_
